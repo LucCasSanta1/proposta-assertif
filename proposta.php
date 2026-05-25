@@ -1,0 +1,7 @@
+<?php
+session_start();
+if (!isset($_SESSION['auth']) || $_SESSION['auth'] !== true) {
+    header('Location: index.php');
+    exit;
+}
+readfile('proposta_cliente.html');

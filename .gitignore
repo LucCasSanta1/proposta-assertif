@@ -1,0 +1,10 @@
+# Propostas dos clientes (arquivos confidenciais — não versionar)
+*.html
+!template_proposta.html
+
+# Credenciais
+.htpasswd
+
+# Sistema
+.DS_Store
+Thumbs.db

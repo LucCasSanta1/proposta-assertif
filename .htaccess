@@ -1,0 +1,10 @@
+# Bloqueia acesso direto aos HTMLs — acesso só via PHP
+<Files "*.html">
+    Order Deny,Allow
+    Deny from all
+</Files>
+
+# Permite robots.txt
+<Files "robots.txt">
+    Allow from all
+</Files>
